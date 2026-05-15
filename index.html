@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SwiftCart — Unified Commerce Platform</title>
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/index.css" />
+  </head>
+  <body>
+    <!-- NAV -->
+    <header class="topbar">
+      <a class="logo" href="index.html">
+        <span class="logo-box">🛒</span>
+        <span class="logo-text">SwiftCart</span>
+      </a>
+      <div class="search">
+        <span class="search-icon">🔍</span>
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search products…"
+          autocomplete="off"
+        />
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#featured-section">Shop</a></li>
+        <li><a href="html/seller.html">Seller Dashboard</a></li>
+        <li><a href="html/rider.html">Rider Portal</a></li>
+      </ul>
+      <a class="nav-cart" href="html/cart.html">
+        🛒 Cart <span class="cart-count">0</span>
+      </a>
+      <button class="nav-toggle" id="navToggle">☰</button>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-inner">
+          <div class="hero-left fade-up">
+            <div class="hero-tag">
+              <span class="tag-dot"></span> Nigeria's #1 Commerce Platform
+            </div>
+            <h1 class="hero-title">
+              Buy. Sell.<br />
+              <span class="hero-accent">Deliver.</span>
+            </h1>
+            <p class="hero-sub">
+              Connect buyers, sellers, and riders in one seamless marketplace.
+              Real-time tracking, instant payments, guaranteed delivery.
+            </p>
+            <div class="hero-btns">
+              <a href="#featured-section" class="btn btn-primary"
+                >Start Shopping →</a
+              >
+              <a href="html/seller.html" class="btn btn-ghost"
+                >Become a Seller</a
+              >
+            </div>
+          </div>
+          <div class="hero-right fade-up" style="--d: 0.15s">
+            <div class="hero-card">
+              <div class="hcard-label">Live delivery</div>
+              <div class="hcard-order">
+                <div class="hcard-icon">📦</div>
+                <div>
+                  <div class="hcard-name">Wireless Headphones</div>
+                  <div class="hcard-status">On its way · 4 min away</div>
+                </div>
+                <div class="hcard-price">₦9,000</div>
+              </div>
+              <div class="hcard-progress">
+                <div class="hcard-bar"><div class="hcard-fill"></div></div>
+                <div class="hcard-steps">
+                  <span class="active">Ordered</span>
+                  <span class="active">Picked up</span>
+                  <span class="active">En route</span>
+                  <span>Delivered</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features-strip">
+      <div class="container">
+        <div class="features-row">
+          <div class="feature-item fade-up" style="--d: 0.05s">
+            <div class="feature-icon">⚡</div>
+            <div>
+              <h4>Fast Delivery</h4>
+              <p>Real-time rider tracking</p>
+            </div>
+          </div>
+          <div class="feature-sep"></div>
+          <div class="feature-item fade-up" style="--d: 0.1s">
+            <div class="feature-icon">🔒</div>
+            <div>
+              <h4>Secure Payments</h4>
+              <p>Protected transactions</p>
+            </div>
+          </div>
+          <div class="feature-sep"></div>
+          <div class="feature-item fade-up" style="--d: 0.15s">
+            <div class="feature-icon">💬</div>
+            <div>
+              <h4>24/7 Support</h4>
+              <p>Always here for you</p>
+            </div>
+          </div>
+          <div class="feature-sep"></div>
+          <div class="feature-item fade-up" style="--d: 0.2s">
+            <div class="feature-icon">✅</div>
+            <div>
+              <h4>Verified Sellers</h4>
+              <p>Trusted merchants only</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats-section">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card fade-up" style="--d: 0.05s">
+            <div class="stat-label">Active Buyers</div>
+            <div class="stat-value">10K+</div>
+            <div class="stat-delta">↑ Growing daily</div>
+          </div>
+          <div class="stat-card fade-up" style="--d: 0.1s">
+            <div class="stat-label">Verified Sellers</div>
+            <div class="stat-value">500+</div>
+            <div class="stat-delta">↑ Vetted merchants</div>
+          </div>
+          <div class="stat-card fade-up" style="--d: 0.15s">
+            <div class="stat-label">Active Riders</div>
+            <div class="stat-value">1,000+</div>
+            <div class="stat-delta">↑ Across Ilorin</div>
+          </div>
+          <div class="stat-card fade-up" style="--d: 0.2s">
+            <div class="stat-label">On-time Delivery</div>
+            <div class="stat-value">98%</div>
+            <div class="stat-delta">↑ Industry-leading</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section id="featured-section" class="products-section">
+      <div class="container">
+        <div class="products-header">
+          <div>
+            <p class="section-label">Shop Now</p>
+            <h2 class="section-title">Featured Products</h2>
+            <p class="section-sub">
+              Discover amazing products from verified sellers
+            </p>
+          </div>
+          <div class="filter-tabs" id="filterTabs">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="electronics">
+              Electronics
+            </button>
+            <button class="filter-btn" data-filter="accessories">
+              Accessories
+            </button>
+            <button class="filter-btn" data-filter="home">Home</button>
+            <button class="filter-btn" data-filter="sports">Sports</button>
+            <button class="filter-btn" data-filter="food">Food</button>
+          </div>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+          <div
+            class="product-card fade-up"
+            data-category="electronics"
+            style="--d: 0.05s"
+          >
+            <div class="product-img-wrap">
+              <img
+                src="images/headphone.webp"
+                alt="Wireless Bluetooth Headphones"
+              />
+              <span class="product-badge">Electronics</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Wireless Bluetooth Headphones</h3>
+              <p class="product-desc">
+                Premium noise-cancelling with 30hr battery life
+              </p>
+              <div class="product-rating">
+                <span class="star">★</span> 4.8
+                <span class="text-muted text-small">(234)</span>
+              </div>
+              <div class="product-footer">
+                <span class="product-price">₦9,000</span>
+                <button
+                  class="btn btn-primary btn-sm add-to-cart"
+                  data-name="Wireless Bluetooth Headphones"
+                  data-price="9000"
+                >
+                  + Add
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="product-card fade-up"
+            data-category="accessories"
+            style="--d: 0.1s"
+          >
+            <div class="product-img-wrap">
+              <img src="images/smartwatch.jpg" alt="Smart Fitness Watch" />
+              <span class="product-badge">Accessories</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Smart Fitness Watch</h3>
+              <p class="product-desc">
+                Heart rate monitor, GPS, sleep tracking
+              </p>
+              <div class="product-rating">
+                <span class="star">★</span> 4.6
+                <span class="text-muted text-small">(2,189)</span>
+              </div>
+              <div class="product-footer">
+                <span class="product-price">₦8,000</span>
+                <button
+                  class="btn btn-primary btn-sm add-to-cart"
+                  data-name="Smart Fitness Watch"
+                  data-price="8000"
+                >
+                  + Add
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="product-card fade-up"
+            data-category="electronics"
+            style="--d: 0.15s"
+          >
+            <div class="product-img-wrap">
+              <img src="images/iPhone-15-pro-Max.jpg" alt="iPhone 15 Pro Max" />
+              <span class="product-badge">Electronics</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">iPhone 15 Pro Max</h3>
+              <p class="product-desc">
+                Titanium design, A17 Pro, Super Retina XDR
+              </p>
+              <div class="product-rating">
+                <span class="star">★</span> 4.7
+                <span class="text-muted text-small">(412)</span>
+              </div>
+              <div class="product-footer">
+                <span class="product-price">₦1.05M</span>
+                <button
+                  class="btn btn-primary btn-sm add-to-cart"
+                  data-name="iPhone 15 Pro Max"
+                  data-price="1050000"
+                >
+                  + Add
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="product-card fade-up"
+            data-category="accessories"
+            style="--d: 0.05s"
+          >
+            <div class="product-img-wrap">
+              <img src="images/wristwatch.jpg" alt="Leather Wristwatch" />
+              <span class="product-badge">Accessories</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Leather Wristwatch</h3>
+              <p class="product-desc">
+                Classic leather strap, precision movement
+              </p>
+              <div class="product-rating">
+                <span class="star">★</span> 4.5
+                <span class="text-muted text-small">(23,453)</span>
+              </div>
+              <div class="product-footer">
+                <span class="product-price">₦7,000</span>
+                <button
+                  class="btn btn-primary btn-sm add-to-cart"
+                  data-name="Leather Wristwatch"
+                  data-price="7000"
+                >
+                  + Add
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="product-card fade-up"
+            data-category="accessories"
+            style="--d: 0.1s"
+          >
+            <div class="product-img-wrap">
+              <img src="images/Laptop-Stand.jpg" alt="Laptop Stand" />
+              <span class="product-badge">Accessories</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Laptop Stand</h3>
+              <p class="product-desc">
+                Ergonomic, portable, boosts productivity
+              </p>
+              <div class="product-rating">
+                <span class="star">★</span> 4.5
+                <span class="text-muted text-small">(23,453)</span>
+              </div>
+              <div class="product-footer">
+                <span class="product-price">₦5,000</span>
+                <button
+                  class="btn btn-primary btn-sm add-to-cart"
+                  data-name="Laptop Stand"
+                  data-price="5000"
+                >
+                  + Add
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="product-card fade-up"
+            data-category="home"
+            style="--d: 0.15s"
+          >
+            <div class="product-img-wrap">
+              <img src="images/lamp.webp" alt="LED Desk Lamp" />
+              <span class="product-badge">Home</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">LED Desk Lamp</h3>
+              <p class="product-desc">
+                Bright, adjustable, energy-saving light
+              </p>
+              <div class="product-rating">
+                <span class="star">★</span> 4.5
+                <span class="text-muted text-small">(23,453)</span>
+              </div>
+              <div class="product-footer">
+                <span class="product-price">₦5,000</span>
+                <button
+                  class="btn btn-primary btn-sm add-to-cart"
+                  data-name="LED Desk Lamp"
+                  data-price="5000"
+                >
+                  + Add
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="product-card fade-up"
+            data-category="home"
+            style="--d: 0.05s"
+          >
+            <div class="product-img-wrap">
+              <img src="images/Smart-Plug.jpg" alt="Smart Plug" />
+              <span class="product-badge">Home</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Smart Plug</h3>
+              <p class="product-desc">
+                Control devices with your phone or voice
+              </p>
+              <div class="product-rating">
+                <span class="star">★</span> 4.5
+                <span class="text-muted text-small">(23,453)</span>
+              </div>
+              <div class="product-footer">
+                <span class="product-price">₦3,000</span>
+                <button
+                  class="btn btn-primary btn-sm add-to-cart"
+                  data-name="Smart Plug"
+                  data-price="3000"
+                >
+                  + Add
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="product-card fade-up"
+            data-category="accessories"
+            style="--d: 0.1s"
+          >
+            <div class="product-img-wrap">
+              <img src="images/phone mount.webp" alt="Phone Mount" />
+              <span class="product-badge">Accessories</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Phone Mount</h3>
+              <p class="product-desc">
+                Secure hands-free phone use in your car
+              </p>
+              <div class="product-rating">
+                <span class="star">★</span> 4.5
+                <span class="text-muted text-small">(23,453)</span>
+              </div>
+              <div class="product-footer">
+                <span class="product-price">₦3,000</span>
+                <button
+                  class="btn btn-primary btn-sm add-to-cart"
+                  data-name="Phone Mount"
+                  data-price="3000"
+                >
+                  + Add
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="no-products" id="noProducts">No products found.</p>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="how-section">
+      <div class="container">
+        <div class="how-head fade-up">
+          <p class="section-label">Process</p>
+          <h2 class="section-title">How SwiftCart Works</h2>
+        </div>
+        <div class="how-grid">
+          <div class="how-step fade-up" style="--d: 0.05s">
+            <div class="how-num">01</div>
+            <h3>Browse & Order</h3>
+            <p>
+              Explore products from trusted sellers and place your order
+              securely with just a few taps.
+            </p>
+          </div>
+          <div class="how-arrow">→</div>
+          <div class="how-step fade-up" style="--d: 0.12s">
+            <div class="how-num">02</div>
+            <h3>Seller Prepares</h3>
+            <p>
+              The seller receives your order and prepares it quickly for pickup
+              by a nearby rider.
+            </p>
+          </div>
+          <div class="how-arrow">→</div>
+          <div class="how-step fade-up" style="--d: 0.19s">
+            <div class="how-num">03</div>
+            <h3>Rider Delivers</h3>
+            <p>
+              A verified rider picks up and delivers to your door — track every
+              step in real time.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      © 2026 SwiftCart · Connecting buyers, sellers, and riders seamlessly.
+    </footer>
+
+    <script src="js/index.js"></script>
+  </body>
+</html>

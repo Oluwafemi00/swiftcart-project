@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rider Portal — SwiftCart</title>
+    <link rel="stylesheet" href="../css/global.css" />
+    <link rel="stylesheet" href="../css/rider.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="logo" href="../index.html">
+        <span class="logo-box">🛒</span>
+        <span class="logo-text">SwiftCart</span>
+      </a>
+      <div class="search">
+        <span class="search-icon">🔍</span>
+        <input type="text" placeholder="Search…" />
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="../index.html">Shop</a></li>
+        <li><a href="seller.html">Seller Dashboard</a></li>
+        <li><a href="rider.html" class="active">Rider Portal</a></li>
+      </ul>
+      <a class="nav-cart" href="cart.html">🛒 Cart</a>
+      <button class="nav-toggle" id="navToggle">☰</button>
+    </header>
+
+    <main class="rider-page container">
+      <!-- RIDER HEADER -->
+      <div class="rider-header">
+        <div class="rider-identity">
+          <div class="rider-avatar">🏍</div>
+          <div>
+            <p class="section-label">Rider Portal</p>
+            <h1 class="section-title">Abdulrahman Sanni</h1>
+            <p class="text-muted text-small">
+              Verified Rider · Ilorin, Kwara State
+            </p>
+          </div>
+        </div>
+        <div class="online-toggle-wrap">
+          <span class="text-muted text-small">Status</span>
+          <label class="toggle-switch">
+            <input type="checkbox" id="onlineToggle" checked />
+            <span class="toggle-track"><span class="toggle-thumb"></span></span>
+          </label>
+          <span class="badge badge-green" id="statusBadge">Online</span>
+        </div>
+      </div>
+
+      <!-- STATS -->
+      <div class="stats-grid">
+        <div class="stat-card fade-up" style="--d: 0.05s">
+          <div class="stat-label">Today's Earnings</div>
+          <div class="stat-value">₦86,500</div>
+          <div class="stat-delta">↑ Great day!</div>
+        </div>
+        <div class="stat-card fade-up" style="--d: 0.1s">
+          <div class="stat-label">Deliveries Today</div>
+          <div class="stat-value">8</div>
+          <div class="stat-delta">↑ 2 more than avg</div>
+        </div>
+        <div class="stat-card fade-up" style="--d: 0.15s">
+          <div class="stat-label">Rating</div>
+          <div class="stat-value"><span class="star">★</span> 4.9</div>
+          <div class="stat-delta">Top 5% of riders</div>
+        </div>
+        <div class="stat-card fade-up" style="--d: 0.2s">
+          <div class="stat-label">Total Deliveries</div>
+          <div class="stat-value">342</div>
+          <div class="stat-delta">All time</div>
+        </div>
+      </div>
+
+      <!-- ORDER TABS -->
+      <div class="rider-tabs">
+        <button class="rtab active" id="tabActive" data-tab="active">
+          My Active <span class="rtab-count">1</span>
+        </button>
+        <button class="rtab" id="tabAvailable" data-tab="available">
+          Available <span class="rtab-count">1</span>
+        </button>
+      </div>
+
+      <!-- ACTIVE ORDER -->
+      <div id="activeSection">
+        <div class="order-big-card fade-up" style="--d: 0.05s">
+          <div class="ocard-top">
+            <div class="ocard-left">
+              <div class="ocard-row">
+                <h3 class="ocard-id">Order #ilorin-0001</h3>
+                <span class="badge badge-amber">In Transit</span>
+              </div>
+              <div class="ocard-total">₦249,970</div>
+            </div>
+            <div class="ocard-fee">
+              <div class="text-muted text-small">Delivery fee</div>
+              <div class="ocard-fee-amount">₦1,200</div>
+            </div>
+          </div>
+
+          <div class="ocard-info">
+            <div class="oinfo-label">PICKUP FROM</div>
+            <div class="oinfo-name">Sango Market Tech Hub</div>
+            <div class="oinfo-sub">
+              No. 14, Sango Market Road, Ilorin, Kwara State
+            </div>
+          </div>
+
+          <div class="ocard-info">
+            <div class="oinfo-label">DELIVER TO</div>
+            <div class="oinfo-name">Temiloluwa Bello</div>
+            <div class="oinfo-sub">12 Unity Road, GRA, Ilorin, Kwara State</div>
+            <div class="oinfo-sub">📞 +234 803 123 4567</div>
+          </div>
+
+          <!-- Live progress bar -->
+          <div class="delivery-progress">
+            <div class="dp-track">
+              <div class="dp-fill" style="width: 65%"></div>
+            </div>
+            <div class="dp-labels">
+              <span class="dp-label done">Picked up</span>
+              <span class="dp-label active">En route</span>
+              <span class="dp-label">Delivered</span>
+            </div>
+          </div>
+
+          <div class="ocard-actions">
+            <button class="btn btn-green" id="completeBtn" style="flex: 1">
+              ✓ Complete Delivery
+            </button>
+            <button class="btn btn-dark" id="callBtn" title="Call customer">
+              📞
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- AVAILABLE ORDER -->
+      <div id="availableSection" class="hidden">
+        <div class="order-big-card fade-up" style="--d: 0.05s">
+          <div class="ocard-top">
+            <div class="ocard-left">
+              <div class="ocard-row">
+                <h3 class="ocard-id">Order #ilorin-0002</h3>
+                <span class="badge badge-muted">Available</span>
+              </div>
+              <div class="ocard-total">₦89,500</div>
+            </div>
+            <div class="ocard-fee">
+              <div class="text-muted text-small">Delivery fee</div>
+              <div class="ocard-fee-amount">₦800</div>
+            </div>
+          </div>
+
+          <div class="ocard-info">
+            <div class="oinfo-label">PICKUP FROM</div>
+            <div class="oinfo-name">Fate Road Coffee Corner</div>
+            <div class="oinfo-sub">7 Fate Road, Ilorin, Kwara State</div>
+          </div>
+
+          <div class="ocard-info">
+            <div class="oinfo-label">DELIVER TO</div>
+            <div class="oinfo-name">Zainab Lawal</div>
+            <div class="oinfo-sub">23 Taiwo Road, Ilorin, Kwara State</div>
+            <div class="oinfo-sub">📞 +234 812 987 6543</div>
+          </div>
+
+          <div class="ocard-actions">
+            <button class="btn btn-primary" id="acceptBtn" style="flex: 1">
+              Accept Order →
+            </button>
+            <button class="btn btn-dark">ℹ Details</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- RECENT DELIVERIES -->
+      <div class="panel fade-up" style="--d: 0.1s; margin-top: 20px">
+        <div class="panel-head-simple">
+          <h2 class="panel-title">Recent Deliveries</h2>
+          <span class="text-muted text-small">Today's history</span>
+        </div>
+        <div class="recent-list">
+          <div class="recent-item">
+            <div class="recent-left">
+              <div class="recent-icon">📦</div>
+              <div>
+                <div class="recent-name">Tanke Junction Mini-Mart</div>
+                <div class="recent-time">2:30 PM</div>
+              </div>
+            </div>
+            <div class="recent-fee">₦1,500</div>
+          </div>
+          <div class="recent-item">
+            <div class="recent-left">
+              <div class="recent-icon">📦</div>
+              <div>
+                <div class="recent-name">Sango Market Tech Hub</div>
+                <div class="recent-time">1:15 PM</div>
+              </div>
+            </div>
+            <div class="recent-fee">₦1,200</div>
+          </div>
+          <div class="recent-item">
+            <div class="recent-left">
+              <div class="recent-icon">📦</div>
+              <div>
+                <div class="recent-name">Geri Alimi Fitness Store</div>
+                <div class="recent-time">12:00 PM</div>
+              </div>
+            </div>
+            <div class="recent-fee">₦1,350</div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">© 2026 SwiftCart</footer>
+    <script src="../js/rider.js"></script>
+  </body>
+</html>
